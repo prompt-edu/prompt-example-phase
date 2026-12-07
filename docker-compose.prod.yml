@@ -21,8 +21,7 @@ services:
       - DB_PASSWORD=${DB_EXAMPLE_PASSWORD}
       - KEYCLOAK_HOST
       - KEYCLOAK_REALM_NAME
-      - SENTRY_ENABLED
-      - SENTRY_DSN_EXAMPLE_SERVER
+      - OTEL_EXPORTER_OTLP_ENDPOINT
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.example-api.rule=Host(`${PHASE_HOST}`) && PathPrefix(`/example-service`)"
