@@ -3,13 +3,13 @@ package main
 import (
 	"github.com/gin-gonic/gin"
 	"github.com/jackc/pgx/v5/pgxpool"
-	promptSDK "github.com/prompt-edu/prompt-sdk"
-	"github.com/prompt-edu/prompt-sdk/promptTypes"
 	"github.com/prompt-edu/prompt-example-phase/server/bodyLimit"
 	"github.com/prompt-edu/prompt-example-phase/server/config"
 	"github.com/prompt-edu/prompt-example-phase/server/copy"
 	db "github.com/prompt-edu/prompt-example-phase/server/db/sqlc"
 	"github.com/prompt-edu/prompt-example-phase/server/example"
+	promptSDK "github.com/prompt-edu/prompt-sdk"
+	"github.com/prompt-edu/prompt-sdk/promptTypes"
 	log "github.com/sirupsen/logrus"
 )
 
@@ -26,7 +26,6 @@ func main() {
 		BasePath:       "/example-service/api",
 		DBEnvPrefix:    "EXAMPLE_SERVER",
 		DefaultDBPort:  "5437",
-		SentryDSNEnv:   "SENTRY_DSN_EXAMPLE_SERVER",
 		DefaultAddress: "localhost:8086",
 		Capabilities: map[string]bool{
 			promptTypes.CapabilityPrivacyExport:   false,
