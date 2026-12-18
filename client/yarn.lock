@@ -23,20 +23,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/biome@npm:2.6.9"
+"@biomejs/biome@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/biome@npm:2.6.10"
   dependencies:
-    "@biomejs/cli-android-arm64": "npm:2.6.9"
-    "@biomejs/cli-android-x64": "npm:2.6.9"
-    "@biomejs/cli-darwin-arm64": "npm:2.6.9"
-    "@biomejs/cli-darwin-x64": "npm:2.6.9"
-    "@biomejs/cli-linux-arm64": "npm:2.6.9"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.6.9"
-    "@biomejs/cli-linux-x64": "npm:2.6.9"
-    "@biomejs/cli-linux-x64-musl": "npm:2.6.9"
-    "@biomejs/cli-win32-arm64": "npm:2.6.9"
-    "@biomejs/cli-win32-x64": "npm:2.6.9"
+    "@biomejs/cli-android-arm64": "npm:2.6.10"
+    "@biomejs/cli-android-x64": "npm:2.6.10"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.10"
+    "@biomejs/cli-darwin-x64": "npm:2.6.10"
+    "@biomejs/cli-linux-arm64": "npm:2.6.10"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.10"
+    "@biomejs/cli-linux-x64": "npm:2.6.10"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.10"
+    "@biomejs/cli-win32-arm64": "npm:2.6.10"
+    "@biomejs/cli-win32-x64": "npm:2.6.10"
   dependenciesMeta:
     "@biomejs/cli-android-arm64":
       optional: true
@@ -60,76 +60,76 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/99e748a06a55f574ab321c0e693bd89b72452b9b5762fbb600fc7a1e4fd1286da5667399f0fb09da81e5fc338e3b50a7b831579376e9980ba8bbac1a0985c4b4
+  checksum: 10c0/6094875df6d15893c6acab6d0c271e483400c85a8756a17712221f213d864a9c7e5b7024930d686e4ff2773bb011dfdde892d770aaabbbf548a937abc8798fcc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-arm64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-android-arm64@npm:2.6.9"
+"@biomejs/cli-android-arm64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.10"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-x64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-android-x64@npm:2.6.9"
+"@biomejs/cli-android-x64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-android-x64@npm:2.6.10"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.9"
+"@biomejs/cli-darwin-arm64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.10"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-darwin-x64@npm:2.6.9"
+"@biomejs/cli-darwin-x64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.10"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.9"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.10"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-linux-arm64@npm:2.6.9"
+"@biomejs/cli-linux-arm64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.10"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.9"
+"@biomejs/cli-linux-x64-musl@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.10"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-linux-x64@npm:2.6.9"
+"@biomejs/cli-linux-x64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.10"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-win32-arm64@npm:2.6.9"
+"@biomejs/cli-win32-arm64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.10"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.6.9":
-  version: 2.6.9
-  resolution: "@biomejs/cli-win32-x64@npm:2.6.9"
+"@biomejs/cli-win32-x64@npm:2.6.10":
+  version: 2.6.10
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.10"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1083,7 +1083,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@module-federation/runtime-tools@npm:^2.9.5":
+"@module-federation/runtime-tools@npm:^2.9.7":
   version: 2.9.7
   resolution: "@module-federation/runtime-tools@npm:2.9.7"
   dependencies:
@@ -2328,7 +2328,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/cli@npm:^2.3.5":
+"@rspack/cli@npm:^2.3.7":
   version: 2.3.7
   resolution: "@rspack/cli@npm:2.3.7"
   peerDependencies:
@@ -2343,7 +2343,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rspack/core@npm:^2.3.5":
+"@rspack/core@npm:^2.3.7":
   version: 2.3.7
   resolution: "@rspack/core@npm:2.3.7"
   dependencies:
@@ -2401,25 +2401,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/query-core@npm:5.108.4":
-  version: 5.108.4
-  resolution: "@tanstack/query-core@npm:5.108.4"
-  checksum: 10c0/3ea20c613e0800b82ccee872a3946b8030156003b8cc15a9c6615b6ce1bd49e4c77935585353f7409a2168c52fc2c02f2d0b619637e77d4f0028f270fb64f17e
+"@tanstack/query-core@npm:5.108.7":
+  version: 5.108.7
+  resolution: "@tanstack/query-core@npm:5.108.7"
+  checksum: 10c0/9205cbd14ecd24cdfa2efd7b3a849d4718d636588f0ee5f6c35a329535335021305a708a5b09bdb72ada636cf55d834594541c07897e1dd9e6ee6945c3543aa7
   languageName: node
   linkType: hard
 
-"@tanstack/react-query@npm:^5.108.4":
-  version: 5.108.4
-  resolution: "@tanstack/react-query@npm:5.108.4"
+"@tanstack/react-query@npm:^5.108.7":
+  version: 5.108.7
+  resolution: "@tanstack/react-query@npm:5.108.7"
   dependencies:
-    "@tanstack/query-core": "npm:5.108.4"
+    "@tanstack/query-core": "npm:5.108.7"
   peerDependencies:
     "@types/react": ^18 || ^19
     react: ^18 || ^19
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/63c2f6c4f99b0c023c26b4b851b25170c402d15001cb6d4c5821dd389a108ea7c1d7ffd91d8d833fde6d8ce011ef01a2dcd3f00a3b8a8870db4b933279a7756b
+  checksum: 10c0/43890f46444d0da6f26cd310b5acca50b4c2678e80657621097f1a7f0a75e82b6a59bc7281ed8f0c4561f1cca3f22b9fe47c54f5fe5088c250bd184bd269ed66
   languageName: node
   linkType: hard
 
@@ -3807,12 +3807,12 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "example_component@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:2.6.9"
-    "@module-federation/runtime-tools": "npm:^2.9.5"
-    "@rspack/cli": "npm:^2.3.5"
-    "@rspack/core": "npm:^2.3.5"
+    "@biomejs/biome": "npm:2.6.10"
+    "@module-federation/runtime-tools": "npm:^2.9.7"
+    "@rspack/cli": "npm:^2.3.7"
+    "@rspack/core": "npm:^2.3.7"
     "@rspack/dev-server": "npm:^2.2.3"
-    "@tanstack/react-query": "npm:^5.108.4"
+    "@tanstack/react-query": "npm:^5.108.7"
     "@tumaet/prompt-shared-state": "npm:1.5.1"
     "@tumaet/prompt-ui-components": "npm:1.13.1"
     "@types/node": "npm:^26.6.11"
@@ -3820,7 +3820,7 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@types/react-is": "npm:^19"
     css-loader: "npm:^7.1.5"
-    lucide-react: "npm:^1.86.0"
+    lucide-react: "npm:^1.89.0"
     postcss: "npm:^8.5.34"
     postcss-loader: "npm:8.2.2"
     react: "npm:^19.3.1"
@@ -3829,7 +3829,7 @@ __metadata:
     react-router-dom: "npm:^7.18.7"
     recharts: "npm:^3.11.3"
     style-loader: "npm:^4.0.0"
-    typescript: "npm:^6.0.3"
+    typescript: "npm:^7.0.2"
   languageName: unknown
   linkType: soft
 
@@ -4254,7 +4254,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.79.0, lucide-react@npm:^1.86.0":
+"lucide-react@npm:^1.79.0":
   version: 1.89.0
   resolution: "lucide-react@npm:1.89.0"
   peerDependencies:
@@ -4264,6 +4264,19 @@ __metadata:
     "@types/react":
       optional: true
   checksum: 10c0/013940d343bb4a217c7cd8092d02c298ac1e303636822f729599b42eb36c552445281fc8592a3b71319bd385a3d2d0ff7ce7fa9a1a5bf9aa1c2e653c4ab26969
+  languageName: node
+  linkType: hard
+
+"lucide-react@npm:^1.89.0":
+  version: 1.94.0
+  resolution: "lucide-react@npm:1.94.0"
+  peerDependencies:
+    "@types/react": "*"
+    react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/bc2b318c95e38ecde654872135d0b8826a343162134e2c65e3d799d9f9c364cff994484d232ceb9189bbab7514541fa081833c318f57cf83f17908e503166b10
   languageName: node
   linkType: hard
 
@@ -5532,16 +5545,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:^6.0.3":
-  version: 6.0.3
-  resolution: "typescript@npm:6.0.3"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/4a25ff5045b984370f48f196b3a0120779b1b343d40b9a68d114ea5e5fff099809b2bb777576991a63a5cd59cf7bffd96ff6fe10afcefbcb8bd6fb96ad4b6606
-  languageName: node
-  linkType: hard
-
 "typescript@npm:^7.0.2":
   version: 7.0.2
   resolution: "typescript@npm:7.0.2"
@@ -5610,16 +5613,6 @@ __metadata:
   bin:
     tsc: bin/tsc
   checksum: 10c0/3dcee51ec8c332492325bcdbf7df48b66668751f127e622ae7d41b6c716eb19184424a45e14f7750f50f340232388b69e6287859155f06a5ce2df76f12cb31cf
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A^6.0.3#optional!builtin<compat/typescript>":
-  version: 6.0.3
-  resolution: "typescript@patch:typescript@npm%3A6.0.3#optional!builtin<compat/typescript>::version=6.0.3&hash=5786d5"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/2f25c74e65663c248fa1ade2b8459d9ce5372ff9dad07067310f132966ebec1d93f6c42f0baf77a6b6a7a91460463f708e6887013aaade22111037457c6b25df
   languageName: node
   linkType: hard
 
